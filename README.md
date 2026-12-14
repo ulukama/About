@@ -1,10 +1,13 @@
-# Lukian Pudliak
+# Dia dhuit! 👋
 
-RPA Developer | Automation Business Analysis | AI & Process Automation
+**Hello! My name is Lúcán, and I'm based in Ireland 🇮🇪**
 
-Exploring and building intelligent automation solutions using UiPath, Python, SQL and AI technologies.
+I'm passionate about Intelligent Automation, Artificial Intelligence and Business Process Optimisation.
 
-Core Skills
+I explore and build automation solutions using UiPath, Python, SQL and AI technologies.
+
+## ⚙️ Core Skills
+
 - Robotic Process Automation (RPA)
 - Business Process Analysis
 - UiPath Studio & Orchestrator
@@ -12,8 +15,13 @@ Core Skills
 - Process Improvement
 - API Integration
 - Git & Version Control
-  
-Featured Projects
+
+## 🚀 Featured Projects
+
 - Invoice Processing Automation
 - Email & Document Automation
 - Business Reporting Automation
+
+## 🎯 Current Focus
+
+Building practical automation solutions, exploring AI-driven workflows and developing expertise in intelligent business process automation.
