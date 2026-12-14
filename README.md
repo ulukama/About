@@ -1,4 +1,4 @@
-# Automation-AI-Portfolio
+# Lukian Pudliak
 
 Exploring and building intelligent automation solutions using UiPath, Python, SQL and AI technologies.
 
