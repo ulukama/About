@@ -12,6 +12,7 @@ Core Skills
 - Process Improvement
 - API Integration
 - Git & Version Control
+  
 Featured Projects
 - Invoice Processing Automation
 - Email & Document Automation
