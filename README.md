@@ -1,6 +1,6 @@
 # Dia dhuit! 👋
 
-**Hello! My name is Lúcán, and I'm based in Ireland 🇮🇪**
+**Hello! My name is Lúcán, and I'm based in Ireland**
 
 I'm passionate about Intelligent Automation, Artificial Intelligence and Business Process Optimisation.
 
